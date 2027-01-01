@@ -2,7 +2,7 @@ source "https://rubygems.org"
 
 gem 'jekyll', '~> 4.4'
 gem 'logger', '~> 1.7'
-gem 'csv', '~> 3.3'
+gem 'csv', '~> 3.4'
 gem 'base64', '~> 0.3.0'
 
 group :jekyll_plugins do
